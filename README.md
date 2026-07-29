@@ -120,4 +120,4 @@ ekstraktor/
 
 ## Licencja
 
-Do ustalenia.
+MIT
