@@ -147,11 +147,6 @@ ekstraktor/
 - [x] Podpięcie modelu LLM przez OpenRouter zamiast zaślepki
 - [x] Obsługa nieprawidłowej odpowiedzi modelu (`502` na zły JSON i niezgodny schemat)
 - [x] Test ścieżki błędnej z mockiem modelu
-- [ ] Obsługa błędów sieciowych i limitów OpenRoutera (timeouty, `429`, brak kredytów)
-- [ ] Nazwa modelu i parametry wywołania w konfiguracji, nie na stałe w kodzie
-- [ ] Walidacja długości i pustego tekstu wejściowego
-- [ ] Rozszerzenie struktury zadania o termin i osobę odpowiedzialną
-- [ ] Wymuszenie formatu odpowiedzi po stronie API modelu zamiast polegania na promptcie
 
 ## Licencja
 
